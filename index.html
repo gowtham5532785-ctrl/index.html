@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Gowtham Balakrishnan</title>
+    <link rel="icon" href="gowtham logo.png">
+    <style>
+        nav{
+            background-color: black;
+            color: white;
+            padding: 20px;
+            
+        }
+        
+        @keyframes colorCycle {
+      0%   { color: red; }
+      25%  { color: yellow; }
+      50%  { color: green; }
+      75%  { color: orange; }
+      85%  { color: blue;}
+      100% { color: red; }
+    }
+
+    /* Respect user's reduced-motion preference */
+    @media (prefers-reduced-motion: reduce) {
+      .color-cycle { animation: none !important; }
+    }
+        
+        li,h1,ul{
+            display: inline;
+            margin-left: 10px;
+        }
+        ul{
+           margin: 300px;
+        }
+        .box1{
+            background-color: black;
+            color: white;
+            height: 200px;
+            width: 600px;
+            padding: 30px;
+            border-radius: 20px;
+            border-color: rgb(254, 254, 254);
+            border-width: 3px;
+            border-style: solid;
+        }
+        body{
+            background-color: grey;
+        }
+        .box2{
+            background-color: black;
+            color: white;
+            height: 650px;
+            width: 700px;
+            padding: 50px;
+            border-radius: 20px;
+            border-color: white;
+            border-width: 3px;
+            border-style: solid;
+        }
+        .box3{
+            background-color: black;
+            color: white;
+            height: 450px;
+            width: 700px;
+            padding: 50px;
+            border-radius: 20px;
+            border-color: white;
+            border-width: 3px;
+            border-style: solid;
+        }
+        .inbox1{
+            background-color: rgb(246, 9, 9);
+            height: 100px;
+            width: 200px;
+            
+  padding: 20px;
+  border-radius: 20px;  /* keeps rounded corners */
+  animation: changeColor 6s infinite alternate;
+}
+
+@keyframes changeColor {
+  0%   { background-color: #ffffff; }   /* white */
+  25%  { background-color: #ffcccb; }   /* light red */
+  50%  { background-color: #add8e6; }   /* light blue */
+  75%  { background-color: #90ee90; }   /* light green */
+  100% { background-color: #f0e68c; }   /* khaki */
+}
+
+        
+        .inbox2{
+            background-color: red;
+            height: 100px;
+            width: 200px;
+            
+  padding: 20px;
+  border-radius: 20px;  /* keeps rounded corners */
+  animation: changeColor 6s infinite alternate;
+}
+
+@keyframes changeColor {
+  0%   { background-color: red; }   
+  25%  { background-color: orange; }   
+  50%  { background-color: green; }   
+  75%  { background-color:yellow; }   
+  100% { background-color: fuchsia; } 
+}
+
+        
+        .inbox3{
+            background-color: red;
+            height: 100px;
+            width: 200px;
+            
+  padding: 20px;
+  border-radius: 20px;  /* keeps rounded corners */
+  animation: changeColor 6s infinite alternate;
+}
+
+@keyframes changeColor {
+  0%   { background-color: #f90000; }   /* white */
+  25%  { background-color: #bbff00; }   /* light red */
+  50%  { background-color: #00b6f3; }   /* light blue */
+  75%  { background-color: #fb00ff; }   /* light green */
+  100% { background-color: #00fc60; }   /* khaki */
+}
+        #box5{
+            background-color: black;
+            height: 700px;
+            width: 900px;
+            color: white;
+            padding: 50px;
+            border-radius: 20px;
+            border-color: white;
+            border-width: 3px;
+            border-style: solid;
+            
+        }
+        .box6{
+            background-color: black;
+            color: white;
+            height: 700px;
+            width: 1000px;
+            margin: 10px;
+            padding: 10px;
+            border-color: white;
+            border-radius: 20px;
+            border-width: 3px;
+            border-style: solid;
+        }
+        #image{
+            border-color: white;
+            border-width: 10px;
+            border-radius: 400px;
+            
+        }
+        #imaged{
+            background-color: white;
+            height: 300px;
+            width: 350px;
+            padding: 10px;
+            margin-top: 1px;
+            border-radius: 20px;
+            padding: 20px;
+            animation: changeColor 2s infinite alternate;
+}
+
+@keyframes changeColor {
+  0%   { background-color: #ffffff; }   /* white */
+  25%  { background-color: #ffcccb; }   /* light red */
+  50%  { background-color: #add8e6; }   /* light blue */
+  75%  { background-color: #90ee90; }   /* light green */
+  100% { background-color: #f0e68c; }   /* khaki */
+}
+        
+            img {
+  transition: transform 0.5s ease, box-shadow 0.5s ease;
+}
+img:hover {
+  transform: scale(1.05) rotate(2deg);
+  box-shadow: 0 0 20px rgba(237, 6, 6, 0.5);
+}
+.box7{
+    background-color: black;
+    color: white;
+    height: 900px;
+    width: 1000px;
+    margin: 10px;
+    padding: 10px;
+    border-radius: 20px;
+    border-color: white;
+    border-style: solid;
+
+}  
+.getintouch{
+    background-color: black;
+    color: white;
+    height: 550px;
+    width: 370px;
+    padding: 40px 20px;
+    border-radius: 20px;
+    border-width: 3px;
+    border-color: white;
+    border-style: solid;
+    box-sizing: 150px 200px;
+    
+}  
+input{
+    background-color: white;
+    border-color: black;
+    width: 290px;
+    height: 40px;
+    border-radius: 10px;
+    border-style: solid;
+    border-color: black;
+}
+.message{
+    height: 150px;
+    width: 290px;
+    border-radius: 15px;
+    background-color: white;
+    border-style: solid;
+    border-color: white;
+
+}
+button{
+    background-color: red;
+    color: white;
+    width: 370px;
+    height: 50px;
+    border-radius: 10px;
+    border: 5px;
+    font-size: 30px;
+    
+}
+
+.link{
+    text-decoration: none;
+    color: rgba(0, 200, 255, 0.763);
+    font-size:x-large;
+}
+.link:hover{
+    color: white;
+}
+.instagram{
+    text-decoration: none;
+    color: red;
+    font-size: x-large;
+}
+.instagram:hover{
+    color: white;
+}
+.dadscloud{
+    text-decoration: none;
+    color: rgb(67, 110, 250);
+    font-size: x-large;
+}
+.dadscloud:hover{
+    color: red;
+}
+
+    </style>
+
+</head>
+<body>
+   <nav>
+    <h1 class="color-cycle"
+      style="animation: colorCycle 1s linear infinite; font-size: 3rem; margin: 1rem 0;">Gowtham</h1>
+    <ul>
+        <li>Home</li>
+        <li>About Me</li>
+        <li>Contact</li>
+        <li>Skills</li>
+    </ul>
+   </nav>
+   <br>
+   <center><h1 style="color: white;">Gowtham Balakrishnan</h1></center>
+   <center><h2 style="color: white;">Welcome</h2></center>
+   <center><div class="box1"><p style="font-size: x-large;">I build powerful web applications and school management systems using React, Firebase, and modern technologies. Helping businesses in Tamil Nadu create exceptional digital experiences.</p></div></center>
+   <br><br><br><br>
+   <center><div class="box2"><div id="imaged"><img src="my photo.jpg" height="290" width="290" id="image"></div><br><h1>About Me</h1><p style="font-size: x-large;">I'm a passionate full-stack web developer based in Coimbatore, Tamil Nadu, specializing in building modern web applications and school management systems. With expertise in React, Firebase, and JavaScript, I help businesses transform their ideas into powerful digital solutions.
+
+From student information systems to e-commerce platforms, I create scalable, user-friendly applications that drive results. I also share my knowledge through blogging about web development trends and best practices.</p></div></center>
+<br><br><br><br>
+<center>
+    <div class="box3">
+        <h1>Skills</h1>
+        <div class="inbox1"><h2>web development</h2>
+        HTML,CSS,JavaScript
+        </div>
+        <hr>
+        <div class="inbox2"><h2>UI/VX Design</h2>
+            Modern, user-centered design
+        </div>
+        <hr>
+        <div class="inbox3">
+            <h2> SEO & Blogging</h2>
+             SEO & Blogging
+        </div>
+        <hr>
+    </div>
+</center>
+<br><br><br><br>
+<center>
+    <div id="box5">
+        <h1 style="font-size: xx-large;">Feature project</h1>
+        <br><br><br>
+        <img src="Miraculous.jpg">
+        <p style="font-size: x-large;">This is a Feature webpage of my music website project displayed on the above image</p>
+        <p style="font-size: x-large">It heighlights trending songs and record-breaking album forthe month The design inclode bar,and user loging/regester options.User can listen to the song and downlode from free and can see resently played music and downloded musics. overall, it looks like a stylish and function musics streating platform in development.</p>
+    </div>
+</center>
+<br><br><br><br>
+<center>
+<div class="box6">
+    <h1>Future project</h1><br><br>
+    <img src="project1.gif" width="900">
+    <p style="font-size: x-large;">This is my above futer project,name is Edgledger. What is the bacic logic of this project is, If any body want create webpage for his bissnes or by own, those people can message that given message box. I will create for his with low bujet  </p>
+</div>
+</center>
+<br><br><br><br>
+<center>
+<div class="box7">
+    <h1>Startup Member</h1>
+    <br><br><br>
+    <img src="dads cloud.png" height="500" width="900">
+    <p style="font-size: x-large;">I am the Head of Customer Success at DadsCloud, a startup dedicated to building the future of hybrid cloud infrastructure with enterprise-grade reliability and educational accessibility. In this role, I lead initiatives to ensure that every client not only adopts our solutions effectively but also experiences measurable growth and value from our services. My focus is on creating a seamless customer journey, from onboarding and training to long-term support, while building strong relationships rooted in trust and transparency. By aligning customer goals with DadsCloud’s mission, I work to drive satisfaction, retention, and success for developers, students, and businesses across India who rely on our cloud infrastructure to innovate and scale. Through this, I aim to contribute to democratizing cloud technology and making professional infrastructure accessible to everyone."</p>
+    <a href="https://dadscloud.com/about/" class="dadscloud" target="_blank">Dads DadsCloud</a>
+</div>
+</center>
+<br><br><br><br>
+<center>
+<section class="getintouch">
+    <h1>Getintouch</h1>
+<form>
+    <br><br>
+    <input type="text" placeholder="Your Name"><br><br>
+    <input type="text" placeholder="Mobile Number"><br><br>
+    <input type="text" placeholder="Your Email"><br><br>
+    <textarea type="text" placeholder="Message"  class="message"></textarea><br><br>
+    <button><b>Sent Message</b></button><br><br>
+    <a href="https://www.linkedin.com/in/gowtham-balakrishnan-42b546385/overlay/about-this-profile/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base%3BPbRdpAe5RxOHpB3vjOVflw%3D%3D" class="link" target="_blank">linkedin</a><br><br>
+    <a href="https://www.instagram.com/gowtham_official_5889/?__pwa=1#" class="instagram" target="_blank">instagram</a>
+</form>
+</section>
+</center>
+
+
+</body>
+</html>
+
